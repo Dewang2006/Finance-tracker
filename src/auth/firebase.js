@@ -1,21 +1,16 @@
-// Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
+import { getAuth } from "firebase/auth";
 
-// Your web app's Firebase configuration
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyCmDiYdsqKR1a5qYOb5R8_v38ZHrdAo3rw",
-  authDomain: "finance-tracker-61d4e.firebaseapp.com",
-  projectId: "finance-tracker-61d4e",
-  storageBucket: "finance-tracker-61d4e.firebasestorage.app",
-  messagingSenderId: "900432625062",
-  appId: "1:900432625062:web:50499a3a1c535786dce367",
-  measurementId: "G-YNVPC34H7T"
+  apiKey: "AIzaSyBak5QE06Aj0s1s_x3jeMyXuGz9D5Jsho8",
+  authDomain: "finance-tracker-69328.firebaseapp.com",
+  projectId: "finance-tracker-69328",
+  storageBucket: "finance-tracker-69328.firebasestorage.app",
+  messagingSenderId: "293510089165",
+  appId: "1:293510089165:web:90e4cf63869480e1f29c84",
+  measurementId: "G-6N5BNNYHQD"
 };
 
-// Initialize Firebase
 const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);
+
+export const auth = getAuth(app);
